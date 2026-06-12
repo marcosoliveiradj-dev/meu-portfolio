@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Criativo | Designer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;0;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <span class="logo-icon">◆</span> Studio
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#templates">Templates</a></li>
+                <li><a href="#services">Serviços</a></li>
+                <li><a href="#about">Sobre</a></li>
+                <li><a href="#contact">Contato</a></li>
+            </ul>
+            <button class="cta-button">Vamos Conversar</button>
+            <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="parallax-bg">
+            <div class="parallax-layer parallax-layer-deep"></div>
+            <div class="parallax-layer parallax-layer-mid"></div>
+            <div class="parallax-layer parallax-layer-front"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">◆ Design & Branding</div>
+            <h1>Crio Experiências<br><span class="gradient-text">Visual Memoráveis</span></h1>
+            <p>Designer gráfico especializado em identidade visual, UI/UX e branding. Transformo suas ideias em designs que comunicam e encantam.</p>
+            <div class="hero-buttons">
+                <button class="cta-button cta-large">
+                    <i class="fas fa-arrow-right"></i> Ver Projetos
+                </button>
+                <button class="secondary-button">
+                    <i class="fas fa-play"></i> Showreel
+                </button>
+            </div>
+            <div class="hero-scroll">
+                <span>Scroll</span>
+                <div class="scroll-line"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <div class="parallax-bg">
+            <div class="parallax-layer parallax-layer-mid"></div>
+        </div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Portfólio</span>
+                <h2>Projetos em Destaque</h2>
+                <p>Uma seleção dos meus melhores trabalhos em design e branding.</p>
+            </div>
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="branding">Branding</button>
+                <button class="filter-btn" data-filter="ui">UI/UX</button>
+                <button class="filter-btn" data-filter="print">Print</button>
+                <button class="filter-btn" data-filter="social">Social Media</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item portfolio-item-large" data-category="branding">
+                    <div class="portfolio-image">
+                        <img src="images/Back 2K.jpg" alt="Summer 2K - Logo Principal" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Branding</span>
+                            <h3>Summer 2K - Identidade Visual</h3>
+                            <p>Projeto completo de branding para marca de moda</p>
+                            <button class="portfolio-btn">Ver Projeto <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="branding">
+                    <div class="portfolio-image">
+                        <img src="images/Back 2K 02.jpg" alt="Summer 2K - Versão 2" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Branding</span>
+                            <h3>Summer 2K - Variação</h3>
+                            <p>Variações da identidade visual</p>
+                            <button class="portfolio-btn">Ver Projeto <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="print">
+                    <div class="portfolio-image">
+                        <img src="images/Back 2K 03.jpg" alt="Summer 2K - Impressões" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Print</span>
+                            <h3>Summer 2K - Aplicações</h3>
+                            <p>Aplicações em materiais impressos</p>
+                            <button class="portfolio-btn">Ver Projeto <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="social">
+                    <div class="portfolio-image">
+                        <img src="images/Back 2K 04.jpg" alt="Summer 2K - Social Media" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Social Media</span>
+                            <h3>Summer 2K - Digital</h3>
+                            <p>Presença nas redes sociais</p>
+                            <button class="portfolio-btn">Ver Projeto <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="branding">
+                    <div class="portfolio-image">
+                        <img src="images/Back 2K 05.jpg" alt="Summer 2K - Detalhes" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Branding</span>
+                            <h3>Summer 2K - Detalhes</h3>
+                            <p>Detalhes da identidade visual</p>
+                            <button class="portfolio-btn">Ver Projeto <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="ui">
+                    <div class="portfolio-image">
+                        <img src="images/Back 2K 06.jpg" alt="Summer 2K - UI" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">UI/UX</span>
+                            <h3>Summer 2K - Web</h3>
+                            <p>Design para plataforma digital</p>
+                            <button class="portfolio-btn">Ver Projeto <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="print">
+                    <div class="portfolio-image">
+                        <img src="images/Back 2K Press.jpg" alt="Summer 2K - Press Kit" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Print</span>
+                            <h3>Summer 2K - Press Kit</h3>
+                            <p>Materiais para imprensa</p>
+                            <button class="portfolio-btn">Ver Projeto <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="templates" class="templates">
+        <div class="parallax-bg">
+            <div class="parallax-layer parallax-layer-deep"></div>
+        </div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Templates</span>
+                <h2>Templates Profissionais</h2>
+                <p>Prontos para usar e personalizar. Economize tempo sem perder qualidade.</p>
+            </div>
+            <div class="templates-grid">
+                <div class="template-card">
+                    <div class="template-preview">
+                        <img src="https://picsum.photos/seed/landing/400/250" alt="Landing Page Dark" class="template-image">
+                        <div class="template-badge">Figma</div>
+                    </div>
+                    <div class="template-info">
+                        <h3>Landing Page Dark</h3>
+                        <p>Template moderno para SaaS e startups</p>
+                        <div class="template-meta">
+                            <span><i class="fas fa-file"></i> 12 páginas</span>
+                            <span><i class="fas fa-download"></i> 2.4k downloads</span>
+                        </div>
+                        <button class="template-btn">Usar Template <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <div class="template-card">
+                    <div class="template-preview">
+                        <img src="https://picsum.photos/seed/socialmedia/400/250" alt="Kit Social Media" class="template-image">
+                        <div class="template-badge">Photoshop</div>
+                    </div>
+                    <div class="template-info">
+                        <h3>Kit Social Media</h3>
+                        <p>Posts e stories para Instagram</p>
+                        <div class="template-meta">
+                            <span><i class="fas fa-file"></i> 50+ templates</span>
+                            <span><i class="fas fa-download"></i> 5.1k downloads</span>
+                        </div>
+                        <button class="template-btn">Usar Template <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <div class="template-card">
+                    <div class="template-preview">
+                        <img src="https://picsum.photos/seed/pitch/400/250" alt="Apresentação Pitch" class="template-image">
+                        <div class="template-badge">Illustrator</div>
+                    </div>
+                    <div class="template-info">
+                        <h3>Apresentação Pitch</h3>
+                        <p>Template para investidores</p>
+                        <div class="template-meta">
+                            <span><i class="fas fa-file"></i> 24 slides</span>
+                            <span><i class="fas fa-download"></i> 3.8k downloads</span>
+                        </div>
+                        <button class="template-btn">Usar Template <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <div class="template-card">
+                    <div class="template-preview">
+                        <img src="https://picsum.photos/seed/dashboard/400/250" alt="Dashboard UI Kit" class="template-image">
+                        <div class="template-badge">Figma</div>
+                    </div>
+                    <div class="template-info">
+                        <h3>Dashboard UI Kit</h3>
+                        <p>Componentes para painéis admin</p>
+                        <div class="template-meta">
+                            <span><i class="fas fa-file"></i> 200+ componentes</span>
+                            <span><i class="fas fa-download"></i> 8.2k downloads</span>
+                        </div>
+                        <button class="template-btn">Usar Template <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <div class="template-card">
+                    <div class="template-preview">
+                        <img src="https://picsum.photos/seed/brandguide/400/250" alt="Brand Guidelines" class="template-image">
+                        <div class="template-badge">Canva</div>
+                    </div>
+                    <div class="template-info">
+                        <h3>Brand Guidelines</h3>
+                        <p>Manual de identidade visual</p>
+                        <div class="template-meta">
+                            <span><i class="fas fa-file"></i> 32 páginas</span>
+                            <span><i class="fas fa-download"></i> 4.5k downloads</span>
+                        </div>
+                        <button class="template-btn">Usar Template <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <div class="template-card">
+                    <div class="template-preview">
+                        <img src="https://picsum.photos/seed/reels/400/250" alt="Reels & Stories" class="template-image">
+                        <div class="template-badge">After Effects</div>
+                    </div>
+                    <div class="template-info">
+                        <h3>Reels & Stories</h3>
+                        <p>Animações para social media</p>
+                        <div class="template-meta">
+                            <span><i class="fas fa-file"></i> 30 templates</span>
+                            <span><i class="fas fa-download"></i> 6.7k downloads</span>
+                        </div>
+                        <button class="template-btn">Usar Template <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="templates-cta">
+                <button class="cta-button cta-large">
+                    <i class="fas fa-grid-3"></i> Ver Todos os Templates
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="parallax-bg">
+            <div class="parallax-layer parallax-layer-mid"></div>
+        </div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Serviços</span>
+                <h2>O Que Eu Faço</h2>
+                <p>Soluções completas de design para sua marca.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Identidade Visual</h3>
+                    <p>Criação de logotipo, paleta de cores, tipografia e manual de marca completo.</p>
+                    <div class="service-price">A partir de R$ 2.500</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>Design de interfaces para apps e sites focados na experiência do usuário.</p>
+                    <div class="service-price">A partir de R$ 3.800</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-bezier-curve"></i>
+                    </div>
+                    <h3>Ilustração</h3>
+                    <p>Ilustrações digitais personalizadas para suas campanhas e projetos.</p>
+                    <div class="service-price">A partir de R$ 800</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3>Social Media</h3>
+                    <p>Design de posts, stories e capas para todas as redes sociais.</p>
+                    <div class="service-price">A partir de R$ 1.200/mês</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-print"></i>
+                    </div>
+                    <h3>Design Gráfico</h3>
+                    <p>Materiais impressos: cartões, flyers, banners e muito mais.</p>
+                    <div class="service-price">A partir de R$ 500</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Motion Design</h3>
+                    <p>Animações e vídeos para suas campanhas digitais.</p>
+                    <div class="service-price">A partir de R$ 2.000</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats-section">
+        <div class="parallax-bg">
+            <div class="parallax-layer parallax-layer-deep"></div>
+        </div>
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-number">150+</span>
+                    <span class="stat-label">Projetos Entregues</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">80+</span>
+                    <span class="stat-label">Clientes Felizes</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">5</span>
+                    <span class="stat-label">Anos de Experiência</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">12</span>
+                    <span class="stat-label">Prêmios Recebidos</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="parallax-bg">
+            <div class="parallax-layer parallax-layer-mid"></div>
+        </div>
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="about-avatar">
+                        <img src="https://picsum.photos/seed/designer/400/400" alt="Marco Creative" class="avatar-placeholder">
+                        <div class="avatar-decoration"></div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-badge">Sobre Mim</span>
+                    <h2>Marco Creative</h2>
+                    <p>Designer gráfico apaixonado por criar experiências visuais que conectam marcas a pessoas. Com 5 anos de atuação no mercado, já ajudei mais de 80 empresas a construírem suas identidades visuais.</p>
+                    <p>Acredito que um bom design não é apenas bonito — ele comunica, resolve problemas e gera resultados.</p>
+                    <div class="about-skills">
+                        <span class="skill-tag">Figma</span>
+                        <span class="skill-tag">Photoshop</span>
+                        <span class="skill-tag">Illustrator</span>
+                        <span class="skill-tag">After Effects</span>
+                        <span class="skill-tag">XD</span>
+                        <span class="skill-tag">Blender</span>
+                    </div>
+                    <div class="about-social">
+                        <a href="#" class="social-link"><i class="fab fa-behance"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="parallax-bg">
+            <div class="parallax-layer parallax-layer-mid"></div>
+        </div>
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-badge">Contato</span>
+                    <h2>Vamos Criar Algo Incrível Juntos?</h2>
+                    <p>Estou disponível para projetos freelance, parcerias ou oportunidades full-time. Vamos conversar!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>hello@studiocriativo.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+55 11 99999-9999</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>São Paulo, Brasil</span>
+                        </div>
+                    </div>
+                    <div class="contact-social">
+                        <a href="#"><i class="fab fa-behance"></i></a>
+                        <a href="#"><i class="fab fa-dribbble"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Seu Nome" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Seu Email" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="">Tipo de Projeto</option>
+                                <option>Identidade Visual</option>
+                                <option>UI/UX Design</option>
+                                <option>Social Media</option>
+                                <option>Ilustração</option>
+                                <option>Outro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Conte sobre seu projeto..." rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="cta-button cta-full">
+                            <i class="fas fa-paper-plane"></i> Enviar Mensagem
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo"><span class="logo-icon">◆</span> Studio</a>
+                    <p>Transformando ideias em designs memoráveis desde 2021.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#portfolio">Portfólio</a>
+                    <a href="#templates">Templates</a>
+                    <a href="#services">Serviços</a>
+                    <a href="#contact">Contato</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-behance"></i></a>
+                    <a href="#"><i class="fab fa-dribbble"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Studio Criativo. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close"><i class="fas fa-times"></i></button>
+        <div class="lightbox-content">
+            <div class="lightbox-image"></div>
+            <div class="lightbox-info">
+                <span class="lightbox-category"></span>
+                <h3 class="lightbox-title"></h3>
+                <p class="lightbox-desc"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
